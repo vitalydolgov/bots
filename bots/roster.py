@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from config import PROFILES_DIR, PROFILE_PATTERN
+from bots.config import PROFILES_DIR, PROFILE_PATTERN
 
 PROMPTS_DIR = Path(__file__).resolve().parent / "instructions" / "prompts"
 

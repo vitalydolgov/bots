@@ -1,7 +1,7 @@
 import shutil
 from pathlib import Path
 
-from config import WORKSPACE_DIR
+from bots.config import WORKSPACE_DIR
 
 BUILTIN_SKILLS_DIR = Path(__file__).resolve().parent / "instructions" / "skills"
 SKILLS_DIR = WORKSPACE_DIR / ".agents" / "skills"

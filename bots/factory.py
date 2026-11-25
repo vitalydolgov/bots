@@ -12,15 +12,15 @@ from google.adk.skills import load_skill_from_dir
 from google.adk.tools.environment import EnvironmentToolset
 from google.adk.tools.skill_toolset import SkillToolset
 
-from config import BOT_ROOT, WORKSPACE_DIR, bot_dir, load_config
-from mcp_images import mcp_image_callback
-from mcp_servers import load_mcps
-from modalities import detect_input_modalities
-from roster import roster_instructions
-from skills import SKILLS_DIR, seed_skills
-from tools.date import DATE_TOOLS
-from tools.memory import make_memory_tools, memory_instructions
-from tools.read_image import READ_IMAGE_TOOLS
+from bots.config import BOT_ROOT, WORKSPACE_DIR, bot_dir, load_config
+from bots.mcp_images import mcp_image_callback
+from bots.mcp_servers import load_mcps
+from bots.modalities import detect_input_modalities
+from bots.roster import roster_instructions
+from bots.skills import SKILLS_DIR, seed_skills
+from bots.tools.date import DATE_TOOLS
+from bots.tools.memory import make_memory_tools, memory_instructions
+from bots.tools.read_image import READ_IMAGE_TOOLS
 
 PROMPTS_DIR = Path(__file__).resolve().parent / "instructions" / "prompts"
 MODALITY_PROMPTS = {"image": PROMPTS_DIR / "vision.md"}

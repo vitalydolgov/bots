@@ -3,7 +3,7 @@ from pathlib import Path
 
 from google.genai import types
 
-from config import WORKSPACE_DIR
+from bots.config import WORKSPACE_DIR
 
 MAX_IMAGE_BYTES = 5 * 1024 * 1024
 TEMP_ROOT = Path("/tmp")

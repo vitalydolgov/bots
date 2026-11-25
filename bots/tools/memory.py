@@ -3,7 +3,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from config import BOT_ROOT, bot_dir
+from bots.config import BOT_ROOT, bot_dir
 
 PROMPT_PATH = Path(__file__).resolve().parent.parent / "instructions" / "prompts" / "memory.md"
 

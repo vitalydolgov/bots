@@ -1,8 +1,8 @@
 import os
 import sys
 
-from config import AGENTS_DIR, BOT_ROOT
-from sync_agents import sync_agents
+from bots.config import AGENTS_DIR, BOT_ROOT
+from bots.sync_agents import sync_agents
 
 ADK_MAIN = "from google.adk.cli import main; main()"
 

@@ -7,7 +7,7 @@ import struct
 
 import httpx
 
-from config import BOT_ROOT
+from bots.config import BOT_ROOT
 
 CACHE_PATH = BOT_ROOT / "cache.json"
 PROBE_TIMEOUT_SECONDS = 10.0

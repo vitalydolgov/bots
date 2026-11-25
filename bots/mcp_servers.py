@@ -4,7 +4,7 @@ import sys
 from google.adk.tools.mcp_tool import McpToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StreamableHTTPConnectionParams
 
-from config import load_mcp_servers
+from bots.config import load_mcp_servers
 
 DEFAULT_STARTUP_TIMEOUT_SECONDS = 30.0
 
