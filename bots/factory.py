@@ -6,13 +6,13 @@ from pathlib import Path
 
 from google.adk.agents import LlmAgent
 from google.adk.apps.app import App, EventsCompactionConfig
-from google.adk.environment import LocalEnvironment
 from google.adk.models.lite_llm import LiteLlm
 from google.adk.skills import load_skill_from_dir
 from google.adk.tools.environment import EnvironmentToolset
 from google.adk.tools.skill_toolset import SkillToolset
 
 from bots.config import BOT_ROOT, WORKSPACE_DIR, bot_dir, load_config
+from bots.environment import SandboxedEnvironment
 from bots.mcp_images import mcp_image_callback
 from bots.mcp_servers import load_mcps
 from bots.modalities import detect_input_modalities
@@ -93,7 +93,7 @@ def create_app(profile: str | None = None) -> App:
         api_key=api_key,
     )
 
-    environment_toolset = EnvironmentToolset(environment=LocalEnvironment(working_dir=WORKSPACE_DIR))
+    environment_toolset = EnvironmentToolset(environment=SandboxedEnvironment(working_dir=WORKSPACE_DIR))
 
     skills = []
     if SKILLS_DIR.is_dir():
